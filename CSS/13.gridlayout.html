@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Layout</title>
+    <style>
+        .container{
+            display: grid;
+            /* grid-template-columns: 100px 500px 500px 200px ; */
+            /* grid-template-columns: 1fr 3fr 5fr; */
+            grid-template-rows:4 1fr;
+            grid-gap: 20px;
+            grid-auto-columns: minmax(50px, auto);
+            /* grid-auto-rows: minmax(4,100px); */
+            background-color: aqua;
+        } 
+        .item{
+            background-color: lightsalmon;
+            border: 3px solid green;
+            border-radius: 3px;
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item">box 1
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+            Impedit obcaecati, doloribus nisi rerum a, numquam cumque,
+            optio atque sapiente excepturi nihil animi voluptates 
+            consectetur illum architecto asperiores nostrum dolorum 
+            facilis nobis expedita minima quod harum? Libero animi 
+            modi quasi veritatis iusto facere incidunt fugit voluptas 
+            id dolores, quisquam architecto, porro, ad aperiam facilis. 
+            Voluptatibus sapiente obcaecati dolores. Maiores debitis 
+            provident a suscipit ea quos est. Perspiciatis aspernatur 
+            voluptatum perferendis fuga iure quos, accusantium nulla quasi
+            facere non ipsam asperiores quisquam totam ducimus reprehenderitv
+            ero? Expedita reprehenderit eius eos sit consequatur veritatis 
+            odit eaque doloribus labore. Veniam alias quos maxime placeat!
+        </div>
+        <div class="item">box 2</div>
+        <div class="item">box 3</div>
+        <div class="item">box 4</div>
+        <div class="item">box 5</div>
+        <div class="item">box 6</div>
+    </div>  
+</body>
+</html>
